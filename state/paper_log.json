@@ -3968,6 +3968,220 @@
       "source_lane": "rss",
       "published": "",
       "title_only": false
+    },
+    {
+      "ts": "1796107551.465669",
+      "doi": "10.1021/acs.est.6c12261",
+      "title": "From Paint to Exposure: Non-target Volatile Poly- and Perfluoroalkyl Substance Screening in Household Paints",
+      "journal": "Environmental Science & Technology",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "rss",
+      "published": "2026-11-30",
+      "title_only": false
+    },
+    {
+      "ts": "1796107551.691599",
+      "doi": "10.1038/s44221-026-00744-4",
+      "title": "Unpredictability of intermittent water supply and associations with child health in urban India",
+      "journal": "Nature Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "rss",
+      "published": "2026-11-30",
+      "title_only": false
+    },
+    {
+      "ts": "1796107551.928329",
+      "doi": "10.1038/s44221-026-00756-0",
+      "title": "Health impacts of urban water network upgrades from the PAASIM matched cohort trial in Beira, Mozambique",
+      "journal": "Nature Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "rss",
+      "published": "2026-11-25",
+      "title_only": false
+    },
+    {
+      "ts": "1796107552.145569",
+      "doi": "10.1021/acsestwater.6c00544",
+      "title": "Stormwater Ditches Receiving Effluent from Decentralized Wastewater Treatment Systems Can Be Reservoirs of Human Sewage in a High-Income Setting",
+      "journal": "ACS ES&T Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "openalex_journal",
+      "published": "2026-11-25",
+      "title_only": false
+    },
+    {
+      "ts": "1796107552.364459",
+      "doi": "10.1007/s44498-026-00205-x",
+      "title": "When to automate and when to deliberate: a complexity-based framework for AI in life cycle assessment",
+      "journal": "Journal of Industrial Ecology",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "rss",
+      "published": "2026-11-30",
+      "title_only": false
+    },
+    {
+      "ts": "1796107552.643869",
+      "doi": "10.1016/j.jclepro.2026.150046",
+      "title": "Machine learning-enabled surrogate life cycle assessment for integrated anaerobic digestion-hydrothermal liquefaction biorefineries: A framework for rapid environmental decision support under data scarcity",
+      "journal": "Journal of Cleaner Production",
+      "topics": [
+        "New TEA/LCA Methods",
+        "Sargassum/Seaweed (HTL, AD, arrested AD)"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "openalex_journal",
+      "published": "2026-11-26",
+      "title_only": true
+    },
+    {
+      "ts": "1796107552.860569",
+      "doi": "10.1016/j.jclepro.2026.149982",
+      "title": "Techno-economic and life-cycle comparison of product-oriented Fischer\u2013Tropsch routes from Chinese food-waste-derived biogas",
+      "journal": "Journal of Cleaner Production",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "openalex_journal",
+      "published": "2026-11-25",
+      "title_only": true
+    },
+    {
+      "ts": "1796107553.088119",
+      "doi": "10.53941/gefr.2026.100018",
+      "title": "Evaluating Optimized Potentially Net-Negative Algal Systems and Biochar Production in Global Carbon Sequestration Strategies",
+      "journal": "Green energy and fuel research.",
+      "topics": [
+        "Sargassum/Seaweed (HTL, AD, arrested AD)",
+        "New TEA/LCA Methods",
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "openalex_keyword",
+      "published": "2026-11-26",
+      "title_only": false
+    },
+    {
+      "ts": "1796107553.326979",
+      "doi": "10.65782/csin.34",
+      "title": "Biomass Pyrolysis Oils as Asphalt Rejuvenators: Performance, Aging and Research Needs",
+      "journal": "Construction Systems & Infrastructure",
+      "topics": [
+        "Biobinder (TEA/LCA/supply chain)"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "openalex_keyword",
+      "published": "2026-11-25",
+      "title_only": false
+    },
+    {
+      "ts": "1796107553.900179",
+      "doi": "10.1021/acs.est.6c16325",
+      "title": "Advancing a Circular Economy: A Special Issue in Environmental Science & Technology, ACS Sustainable Chemistry & Engineering, and ACS Sustainable Resource Management",
+      "journal": "Environmental Science & Technology",
+      "topics": [
+        "Followed Authors"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "openalex_author",
+      "published": "2026-11-24",
+      "title_only": false,
+      "matched_authors": [
+        "Jeremy S. Guest"
+      ]
+    },
+    {
+      "ts": "1796107554.327569",
+      "doi": null,
+      "title": "Fred L. Bookstein (1947\u20132026)",
+      "journal": "Nature Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1796107554.542279",
+      "doi": null,
+      "title": "Navigating grief in academia: ways to find balance",
+      "journal": "Nature Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1796107554.758289",
+      "doi": null,
+      "title": "From sketch to publication-ready flowchart: how AI tools can bridge the gap",
+      "journal": "Nature Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1796107555.001549",
+      "doi": null,
+      "title": "Becoming a mother redefined my professional \u2018growth curve\u2019",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1796107555.216049",
+      "doi": null,
+      "title": "\u2018Enormous fear\u2019: Scientist shares arrest by ICE despite pristine paper trail",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1796107555.434159",
+      "doi": null,
+      "title": "myIDP: Creating a career plan by you for you",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-01",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
     }
   ],
   "runs": [
@@ -4312,6 +4526,31 @@
       "claude_input_tokens": 505236,
       "claude_output_tokens": 24355,
       "claude_cost_usd": 1.881,
+      "empty_feeds": []
+    },
+    {
+      "date": "2026-12-01",
+      "collected": {
+        "rss": 64,
+        "openalex_journal": 289,
+        "openalex_keyword": 245,
+        "openalex_author": 1
+      },
+      "duplicates_removed": 100,
+      "already_posted_removed": 1,
+      "scored": 489,
+      "skipped_no_abstract": 7,
+      "relevant": 16,
+      "posted": 16,
+      "posted_by_lane": {
+        "rss": 10,
+        "openalex_journal": 3,
+        "openalex_keyword": 2,
+        "openalex_author": 1
+      },
+      "claude_input_tokens": 498576,
+      "claude_output_tokens": 23614,
+      "claude_cost_usd": 1.8499,
       "empty_feeds": []
     }
   ]
