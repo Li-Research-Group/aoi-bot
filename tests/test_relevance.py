@@ -4,7 +4,7 @@ Claude token usage -- run_weekly.py feeds those into the run stats record."""
 
 import json
 
-from relevance import filter_relevant, heuristic_filter
+from relevance import _extract_json, _SYSTEM_PROMPT, filter_relevant, heuristic_filter
 
 
 class _FakeBlock:
@@ -123,3 +123,25 @@ def test_system_prompt_requires_english_text():
     system = client.calls[0]["system"]
     assert "English" in system
     assert "title is not in English" in system
+
+
+# --- JSON extraction ---------------------------------------------------
+
+def test_extract_json_plain_object():
+    assert _extract_json('{"relevant": false, "topics": [], "reason": "x"}')["relevant"] is False
+
+
+def test_extract_json_tolerates_fence_and_prose():
+    fenced = "```json\n" + '{"relevant": true, "topics": ["A"], "reason": "r"}' + "\n```"
+    assert _extract_json(fenced)["topics"] == ["A"]
+    prose = 'Judging by the abstract: {"relevant": true, "topics": ["A"], "reason": "r"} Done.'
+    assert _extract_json(prose)["relevant"] is True
+
+
+def test_extract_json_returns_none_when_no_object():
+    assert _extract_json("The paper is about glass waste, so no.") is None
+    assert _extract_json("[1, 2]") is None
+
+
+def test_cross_cutting_topic_description_reaches_the_prompt():
+    assert "Do NOT match ordinary circular-economy" in _SYSTEM_PROMPT

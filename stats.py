@@ -14,18 +14,19 @@ import re
 from collections import Counter
 from statistics import median
 
-# USD per 1,000,000 tokens, as (input, output). Keep in sync with the
-# model set in relevance.py. An unknown model -> cost reported as None
-# rather than a wrong number.
+# USD per 1,000,000 tokens, as (input, output), as of 2026-12 (source: the
+# Anthropic pricing page). Must include the model set in relevance.py; the
+# others are the current lineup, kept so the monthly model-review issue can
+# compare candidates' prices. Refresh this table at each review. A model not
+# listed -> cost reported as None rather than a wrong number.
+# Haiku 5.5's price is for prompts up to 100K tokens ($0.50 / $2.50 beyond) --
+# far above what one abstract needs.
 MODEL_PRICING = {
-    "claude-fable-5": (10.0, 50.0),
-    "claude-opus-5": (5.0, 25.0),
-    "claude-opus-4-8": (5.0, 25.0),
-    "claude-opus-4-7": (5.0, 25.0),
-    "claude-opus-4-6": (5.0, 25.0),
-    "claude-sonnet-5": (2.0, 10.0),
-    "claude-sonnet-4-6": (3.0, 15.0),
-    "claude-haiku-4-5": (1.0, 5.0),
+    "claude-sonnet-4-6": (3.0, 15.0),   # in use
+    "claude-sonnet-5-5": (2.0, 10.0),
+    "claude-haiku-5-5": (0.10, 0.50),
+    "claude-opus-5-5": (4.0, 20.0),
+    "claude-fable-5-2": (8.0, 40.0),
 }
 
 

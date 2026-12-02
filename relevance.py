@@ -9,7 +9,8 @@ import os
 
 from config import JOURNALS, JOURNAL_ISSNS, TOPICS
 
-MODEL = "claude-sonnet-4-6"
+MODEL = "claude-haiku-5-5"
+EFFORT = "low"
 
 # Papers from a tracked journal with no abstract (Elsevier releases none) are
 # still scored -- on the title alone. Papers from anywhere else with no
@@ -55,6 +56,25 @@ relevant if the title clearly and specifically points to one of the topics.
 """
 
 
+def _extract_json(text: str) -> dict | None:
+    """Parse the model's reply as a JSON object. Tolerates a code fence or a
+    sentence of prose around the object (some models add one); returns None
+    if no JSON object can be recovered."""
+    text = text.strip()
+    candidates = [text]
+    start, end = text.find("{"), text.rfind("}")
+    if 0 <= start < end:
+        candidates.append(text[start:end + 1])
+    for candidate in candidates:
+        try:
+            result = json.loads(candidate)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(result, dict):
+            return result
+    return None
+
+
 def score_paper(client, paper: dict) -> tuple[dict, tuple[int, int]]:
     """Returns ({"relevant": bool, "topics": [...], "reason": str},
     (input_tokens, output_tokens)) -- the token counts feed the run stats."""
@@ -67,16 +87,18 @@ def score_paper(client, paper: dict) -> tuple[dict, tuple[int, int]]:
     user_content = f"Title: {paper['title']}\nJournal: {paper.get('journal', '')}\n{body}"
     response = client.messages.create(
         model=MODEL,
-        max_tokens=300,
+        # Headroom for the JSON; effort stays low, the setting that was tested
+        # (see compare_models.py).
+        max_tokens=1000,
+        output_config={"effort": EFFORT},
         system=_SYSTEM_PROMPT,
         messages=[{"role": "user", "content": user_content}],
     )
     usage = getattr(response, "usage", None)
     tokens = (getattr(usage, "input_tokens", 0) or 0, getattr(usage, "output_tokens", 0) or 0)
     text = "".join(block.text for block in response.content if block.type == "text")
-    try:
-        result = json.loads(text.strip())
-    except json.JSONDecodeError:
+    result = _extract_json(text)
+    if result is None:
         print(f"[warn] could not parse relevance response for '{paper['title'][:60]}': {text[:200]}")
         return {"relevant": False, "topics": [], "reason": "parse error"}, tokens
     return result, tokens

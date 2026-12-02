@@ -1,0 +1,48 @@
+name: Model review
+
+# Monthly reminder to revisit the Claude model choice: lists models released
+# since the one in relevance.py and opens a GitHub issue with a checklist
+# (pricing is a manual check -- the API doesn't expose it). You are notified
+# through GitHub's normal issue notifications.
+on:
+  schedule:
+    # First of every month at 14:00 UTC.
+    - cron: "0 14 1 * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Build the review report
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python check_models.py --out model_review.md
+
+      - name: Open (or update) the review issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title=$(head -n1 model_review.md | sed 's/^# //')
+          tail -n +3 model_review.md > body.md
+          gh label create model-review --color 0E8A16 \
+            --description "Periodic Claude model/pricing review" 2>/dev/null || true
+          existing=$(gh issue list --label model-review --state open --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            # Last month's review was never closed: comment instead of piling up issues.
+            gh issue comment "$existing" --body-file body.md
+          else
+            gh issue create --title "$title" --label model-review --body-file body.md
+          fi

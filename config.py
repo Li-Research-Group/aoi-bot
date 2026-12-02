@@ -179,6 +179,18 @@ TOPICS = {
         "journals": ["ACS ES&T Water", "ACS ES&T Engineering", "Water Research", "Water Research X"],
     },
     "Cross-Cutting / High-Impact": {
+        # Without a description, newer models read the keywords literally and
+        # matched any circular-economy case study (PVC recycling, coal-mining
+        # waste, ...); Sonnet 4.6 and the newer models disagreed on 9 of 60.
+        "description": (
+            "Only papers of broad, high-level significance to sustainability "
+            "or the energy transition -- the kind published in Energy & "
+            "Environmental Science, Nature Water, Nature Sustainability or "
+            "Nature Energy. Do NOT match ordinary circular-economy or "
+            "waste-valorization case studies (recycling one material, reusing "
+            "one waste stream, a materials-science study that mentions waste "
+            "reuse); those count only if they fit another topic."
+        ),
         "keywords": [
             "sustainability energy transition", "circular economy waste valorization",
         ],

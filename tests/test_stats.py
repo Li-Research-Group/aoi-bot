@@ -24,6 +24,7 @@ def test_estimate_cost_unknown_model_returns_none():
     assert estimate_cost_usd("mystery-model-9", 1000, 1000) is None
 
 
+
 # --- build_run_record ------------------------------------------------
 
 def _posted_log():
