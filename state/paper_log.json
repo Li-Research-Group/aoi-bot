@@ -4182,6 +4182,374 @@
       "source_lane": "rss",
       "published": "",
       "title_only": false
+    },
+    {
+      "ts": "1796706333.097659",
+      "doi": "10.1039/d6ee05413g",
+      "title": "Flash recycling of waste cement",
+      "journal": "Energy & Environmental Science",
+      "topics": [
+        "Cement/Concrete Recycling TEA/LCA",
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "2026-12-04",
+      "title_only": false
+    },
+    {
+      "ts": "1796706333.295139",
+      "doi": "10.1016/j.jclepro.2026.150087",
+      "title": "Performance of alternative Portland clinker feedstocks and substitutes: A multi-criteria evaluation",
+      "journal": "Journal of Cleaner Production",
+      "topics": [
+        "Cement/Concrete Recycling TEA/LCA"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-01",
+      "title_only": false
+    },
+    {
+      "ts": "1796706333.469379",
+      "doi": "10.1016/j.wasman.2026.116023",
+      "title": "Life cycle assessment of sustainable concrete using palm kernel shell and empty fruit bunch biochar",
+      "journal": "Waste Management",
+      "topics": [
+        "Cement/Concrete Recycling TEA/LCA"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-01",
+      "title_only": false
+    },
+    {
+      "ts": "1796706333.646009",
+      "doi": "10.1021/acs.est.6c10317",
+      "title": "Transforming Human Settlements for Environment, Sustainability, Health, Climate Resilience, and Equity in the 21st Century: A Social-Ecological-Infrastructural-Urban Systems Science",
+      "journal": "Environmental Science & Technology",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "2026-12-07",
+      "title_only": false
+    },
+    {
+      "ts": "1796706333.816479",
+      "doi": "10.1021/acs.est.6c04388",
+      "title": "The North\u2013South Divide in Drivers of Renewable Energy Embodied in Global Trade",
+      "journal": "Environmental Science & Technology",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "2026-12-07",
+      "title_only": false
+    },
+    {
+      "ts": "1796706334.009299",
+      "doi": "10.1038/s41560-026-02168-6",
+      "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
+      "journal": "Nature Energy",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "2026-12-03",
+      "title_only": false
+    },
+    {
+      "ts": "1796706334.181109",
+      "doi": "10.1021/acsenvironau.6c00217",
+      "title": "Leap from Lab to Field: A Tutorial for Scaling up In Situ Groundwater Remediation Technologies",
+      "journal": "ACS Environmental Au",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "2026-12-05",
+      "title_only": false
+    },
+    {
+      "ts": "1796706334.344969",
+      "doi": "10.1021/acsestwater.6c01242",
+      "title": "Field Performance of a Bioretention System in Removing 6PPD-Quinone and Other Tire-Derived Chemicals in Stormwater Runoff",
+      "journal": "ACS ES&T Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "2026-12-06",
+      "title_only": false
+    },
+    {
+      "ts": "1796706334.524119",
+      "doi": "10.1021/acsestwater.6c00753",
+      "title": "Process Design, Performance Assessment, and Operational Optimization of a High-Quality Drinking Water Treatment Plant in China",
+      "journal": "ACS ES&T Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "2026-12-06",
+      "title_only": false
+    },
+    {
+      "ts": "1796706334.686889",
+      "doi": "10.1021/acsestwater.6c01598",
+      "title": "From Analytical Sensitivity to Surveillance Sensitivity: Designing Wastewater Pathogen Monitoring Networks",
+      "journal": "ACS ES&T Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "2026-12-06",
+      "title_only": false
+    },
+    {
+      "ts": "1796706334.864569",
+      "doi": "10.1021/acssuschemeng.6c08975",
+      "title": "Environmental Impact Assessment of Automotive Components Produced Using Banknote Waste and Recycled Plastic: Open-Loop Recycling Case Study",
+      "journal": "ACS Sustainable Chemistry & Engineering",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-04",
+      "title_only": false
+    },
+    {
+      "ts": "1796706335.029339",
+      "doi": "10.1021/acssuschemeng.6c09669",
+      "title": "Carbon Footprint of Laboratory Analyses: Quantitative Greenhouse Gas Accounting for Liquid, Gas, and Supercritical Fluid Chromatographic Techniques",
+      "journal": "ACS Sustainable Chemistry & Engineering",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_journal",
+      "published": "2026-11-30",
+      "title_only": false
+    },
+    {
+      "ts": "1796706335.205349",
+      "doi": "10.1016/j.jclepro.2026.150081",
+      "title": "Integrating life cycle and circularity assessment to evaluate circular design and manufacturing strategies for climbing holds",
+      "journal": "Journal of Cleaner Production",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-01",
+      "title_only": false
+    },
+    {
+      "ts": "1796706335.366189",
+      "doi": "10.1016/j.jclepro.2026.150138",
+      "title": "Development of a water-equivalent indicator for integrating water quantity and water quality impacts in life cycle assessment",
+      "journal": "Journal of Cleaner Production",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-01",
+      "title_only": false
+    },
+    {
+      "ts": "1796706335.539269",
+      "doi": "10.1016/j.algal.2026.105108",
+      "title": "Hydrothermal liquefaction of wastewater-grown algae and biosolids for renewable fuels: An integrated techno-economic and life cycle assessment",
+      "journal": "Algal Research",
+      "topics": [
+        "Sargassum/Seaweed (HTL, AD, arrested AD)"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-01",
+      "title_only": true
+    },
+    {
+      "ts": "1796706335.717679",
+      "doi": "10.1016/j.algal.2026.105098",
+      "title": "Why we need to consider the family Fucaceae (Phaeophyceae) for seaweed aquaculture",
+      "journal": "Algal Research",
+      "topics": [
+        "Sargassum/Seaweed (HTL, AD, arrested AD)"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_journal",
+      "published": "2026-11-30",
+      "title_only": false
+    },
+    {
+      "ts": "1796706335.884469",
+      "doi": "10.70212/cdrxiv.2026605.v1",
+      "title": "Seaweed cultivation for carbon dioxide removal: Untangling the process chain",
+      "journal": "",
+      "topics": [
+        "Sargassum/Seaweed (HTL, AD, arrested AD)"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_keyword",
+      "published": "2026-11-30",
+      "title_only": false
+    },
+    {
+      "ts": "1796706336.047489",
+      "doi": "10.1016/j.conbuildmat.2026.149157",
+      "title": "High-RAP recycled asphalt mixtures with a palm oil-based rejuvenator: Laboratory performance, blending behavior, and field application",
+      "journal": "Construction and Building Materials",
+      "topics": [
+        "Biobinder (TEA/LCA/supply chain)"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-01",
+      "title_only": true
+    },
+    {
+      "ts": "1796706336.230719",
+      "doi": "10.1007/s42947-026-00976-3",
+      "title": "Utilization of Polymeric and Oil-based Wastes as Asphalt Binder Modifiers: A Review",
+      "journal": "International Journal of Pavement Research and Technology",
+      "topics": [
+        "Biobinder (TEA/LCA/supply chain)"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-04",
+      "title_only": false
+    },
+    {
+      "ts": "1796706336.399889",
+      "doi": "10.1371/journal.pone.0363534",
+      "title": "Interfacial thermodynamics, AFM pull-off response, and high-temperature rheology of enzymatic hydrolysis lignin\u2013MDI-modified asphalt binders",
+      "journal": "PLoS ONE",
+      "topics": [
+        "Biobinder (TEA/LCA/supply chain)"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-04",
+      "title_only": false
+    },
+    {
+      "ts": "1796706336.560279",
+      "doi": "10.26434/chemrxiv.15013291/v1",
+      "title": "DISSOLVE: An LLM Agent for Automated Workflows in Dissolution-based Plastics Recycling",
+      "journal": "ChemRxiv",
+      "topics": [
+        "Process Modeling Tools"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-03",
+      "title_only": false
+    },
+    {
+      "ts": "1796706336.896419",
+      "doi": "10.31223/x5mz45",
+      "title": "Air Quality Co-benefits from Market Driven Large-scale Deployment of Waste-to-energy Systems in California",
+      "journal": "EarthArXiv (California Digital Library)",
+      "topics": [
+        "Followed Authors"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "openalex_author",
+      "published": "2026-12-01",
+      "title_only": false,
+      "matched_authors": [
+        "Corinne D. Scown"
+      ]
+    },
+    {
+      "ts": "1796706337.239689",
+      "doi": null,
+      "title": "Will vibe-coded software help your research?",
+      "journal": "Nature Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1796706337.404839",
+      "doi": null,
+      "title": "How to cope with teasing for being too nerdy",
+      "journal": "Nature Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1796706337.561829",
+      "doi": null,
+      "title": "I moved from San Francisco to Southeast Asia to pivot towards HIV research",
+      "journal": "Nature Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1796706337.727889",
+      "doi": null,
+      "title": "\u2018Paralyzing\u2019: How Trump brought chaos and uncertainty to a top research school",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1796706337.895309",
+      "doi": null,
+      "title": "I fell off my horse and into a midcareer crisis",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1796706338.060939",
+      "doi": null,
+      "title": "Becoming a mother redefined my professional \u2018growth curve\u2019",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-08",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
     }
   ],
   "runs": [
@@ -4551,6 +4919,31 @@
       "claude_input_tokens": 498576,
       "claude_output_tokens": 23614,
       "claude_cost_usd": 1.8499,
+      "empty_feeds": []
+    },
+    {
+      "date": "2026-12-08",
+      "collected": {
+        "rss": 65,
+        "openalex_journal": 357,
+        "openalex_keyword": 260,
+        "openalex_author": 1
+      },
+      "duplicates_removed": 88,
+      "already_posted_removed": 4,
+      "scored": 581,
+      "skipped_no_abstract": 9,
+      "relevant": 52,
+      "posted": 28,
+      "posted_by_lane": {
+        "rss": 14,
+        "openalex_journal": 9,
+        "openalex_keyword": 4,
+        "openalex_author": 1
+      },
+      "claude_input_tokens": 948066,
+      "claude_output_tokens": 90504,
+      "claude_cost_usd": 0.1401,
       "empty_feeds": []
     }
   ]
