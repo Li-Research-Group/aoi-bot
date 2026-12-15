@@ -4550,6 +4550,409 @@
       "source_lane": "rss",
       "published": "",
       "title_only": false
+    },
+    {
+      "ts": "1797338443.548669",
+      "doi": "10.1039/d6ee05510a",
+      "title": "Electroreduction of ocean nitrate to ammonia",
+      "journal": "Energy & Environmental Science",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "2026-12-14",
+      "title_only": false
+    },
+    {
+      "ts": "1797338443.618949",
+      "doi": "10.1021/acs.est.6c10669",
+      "title": "Moderate Dietary Shifts as a Key Lever for Achieving Net-Zero Pork Production in China",
+      "journal": "Environmental Science & Technology",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "2026-12-14",
+      "title_only": false
+    },
+    {
+      "ts": "1797338443.732919",
+      "doi": "10.1021/acs.est.6c08935",
+      "title": "From Dry Fields to Empty Plates: Tracing Drought Exposure across European Agriculture Supply Chains",
+      "journal": "Environmental Science & Technology",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "2026-12-14",
+      "title_only": false
+    },
+    {
+      "ts": "1797338443.817699",
+      "doi": "10.1021/acs.est.5c16962",
+      "title": "Integrating DAC with HVAC Systems: A Pathway toward Net-Zero Carbon Buildings",
+      "journal": "Environmental Science & Technology",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "2026-12-14",
+      "title_only": false
+    },
+    {
+      "ts": "1797338443.891239",
+      "doi": "10.1021/acsestwater.6c00908",
+      "title": "Quantifying Spatial-Leakage Inflation in Machine-Learning Models of PFAS Occurrence at the Regulatory Threshold",
+      "journal": "ACS ES&T Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "2026-12-14",
+      "title_only": false
+    },
+    {
+      "ts": "1797338443.964179",
+      "doi": "10.1021/acs.est.6c09126",
+      "title": "Screening of PFAS Groundwater Contamination Sources across Six European Countries Using Toxicity Weighting and Machine Learning",
+      "journal": "Environmental Science & Technology",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "2026-12-14",
+      "title_only": false
+    },
+    {
+      "ts": "1797338444.041049",
+      "doi": "10.1038/s44221-026-00766-y",
+      "title": "The importance of knowing when water will flow",
+      "journal": "Nature Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "2026-12-09",
+      "title_only": false
+    },
+    {
+      "ts": "1797338444.112109",
+      "doi": "10.1038/s44221-026-00764-0",
+      "title": "Preventing pet parasiticide pollution at national scales",
+      "journal": "Nature Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)",
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "2026-12-08",
+      "title_only": false
+    },
+    {
+      "ts": "1797338444.182239",
+      "doi": "10.1021/acs.est.6c06656",
+      "title": "Atmospheric Trade-Offs of Combustible-to-Noncombustible Material Transitions in Wildfire-Prone Communities",
+      "journal": "Environmental Science & Technology",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "2026-12-14",
+      "title_only": false
+    },
+    {
+      "ts": "1797338444.248679",
+      "doi": "10.1007/s44498-026-00234-6",
+      "title": "Mainstreaming absolute sustainability: insights from a community-based consultation",
+      "journal": "Journal of Industrial Ecology",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "2026-12-10",
+      "title_only": false
+    },
+    {
+      "ts": "1797338444.311019",
+      "doi": "10.1007/s44498-026-00244-4",
+      "title": "A systematic review of key factors influencing the environmental impacts of apparel from post-manufacturing to end-of-life",
+      "journal": "Journal of Industrial Ecology",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "2026-12-09",
+      "title_only": false
+    },
+    {
+      "ts": "1797338444.382679",
+      "doi": "10.1039/d6gc03799b",
+      "title": "Rapid prioritization of bacterial fermentation routes for sustainable biochemical production using data-efficient multi-criteria decision analysis",
+      "journal": "Green Chemistry",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_journal",
+      "published": "2027-01-01",
+      "title_only": false
+    },
+    {
+      "ts": "1797338444.465379",
+      "doi": "10.1016/j.conbuildmat.2026.149224",
+      "title": "A sustainable fiber-reinforcement strategy for geopolymer recycled aggregate concrete: Strength development, Shrinkage mitigation and CO2 emission impacts",
+      "journal": "Construction and Building Materials",
+      "topics": [
+        "Cement/Concrete Recycling TEA/LCA"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-12",
+      "title_only": true
+    },
+    {
+      "ts": "1797338444.598539",
+      "doi": "10.1016/j.conbuildmat.2026.149208",
+      "title": "Performance behaviour of hydrolysis lignin as a sustainable modifier for durable low-carbon asphalt",
+      "journal": "Construction and Building Materials",
+      "topics": [
+        "Biobinder (TEA/LCA/supply chain)"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-12",
+      "title_only": false
+    },
+    {
+      "ts": "1797338444.666999",
+      "doi": "10.59490/pfdm.2025.1100",
+      "title": "Economic and Environmental Modelling of Bio Binders for New Zealand Transport Infrastructure",
+      "journal": "",
+      "topics": [
+        "Biobinder (TEA/LCA/supply chain)"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-11",
+      "title_only": false
+    },
+    {
+      "ts": "1797338444.746579",
+      "doi": "10.59490/pfdm.2025.1121",
+      "title": "Workability of Asphalt Binder Modified with Waste Groundnut Oil",
+      "journal": "",
+      "topics": [
+        "Biobinder (TEA/LCA/supply chain)"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-11",
+      "title_only": false
+    },
+    {
+      "ts": "1797338444.820399",
+      "doi": "10.1039/d6fb00192k",
+      "title": "Sustainable recovery of carotenoids from the edible seaweed sea spaghetti (Himanthalia elongata): 2-methyltetrahydrofuran and microwave-assisted extraction as alternatives to conventional solvents and extraction methods assessed by life cycle assessment",
+      "journal": "Sustainable Food Technology",
+      "topics": [
+        "Sargassum/Seaweed (HTL, AD, arrested AD)"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_keyword",
+      "published": "2027-01-01",
+      "title_only": false
+    },
+    {
+      "ts": "1797338444.894909",
+      "doi": "10.1016/j.biombioe.2026.110498",
+      "title": "Cascading protein recovery and hydrothermal liquefaction of filamentous green algae for high-quality biocrude production",
+      "journal": "Biomass and Bioenergy",
+      "topics": [
+        "Sargassum/Seaweed (HTL, AD, arrested AD)"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-11",
+      "title_only": false
+    },
+    {
+      "ts": "1797338444.961029",
+      "doi": "10.51401/5s42gf26",
+      "title": "EXPLAINABLE AI BASED DECISION SUPPORT SYSTEM FOR HYDROTHERMAL LIQUEFACTION OF SEAWEED BIOMASS",
+      "journal": "Jurnal Informatika Teknologi dan Sains (Jinteks)",
+      "topics": [
+        "Sargassum/Seaweed (HTL, AD, arrested AD)"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-10",
+      "title_only": false
+    },
+    {
+      "ts": "1797338445.030789",
+      "doi": "10.5281/zenodo.25123682",
+      "title": "Data and code for: Biocatalyst engineering outperforms process redesign for sustainable amoxicillin manufacturing",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "topics": [
+        "Process Modeling Tools (BioSTEAM/QSDsan-like)"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-12",
+      "title_only": false
+    },
+    {
+      "ts": "1797338445.177769",
+      "doi": "10.1039/d6gc04057h",
+      "title": "Scalable production of bio-isoprene via integrated fermentation, off-gas capture and catalytic conversion of isoprenyl acetate",
+      "journal": "Green Chemistry",
+      "topics": [
+        "Followed Authors"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_author",
+      "published": "2027-01-01",
+      "title_only": false,
+      "matched_authors": [
+        "Corinne D. Scown"
+      ]
+    },
+    {
+      "ts": "1797338445.257429",
+      "doi": "10.5281/zenodo.25077528",
+      "title": "BioCirV Analytical Dataset - California Agricultural Residue Characterization",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "topics": [
+        "Followed Authors"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_author",
+      "published": "2026-12-11",
+      "title_only": false,
+      "matched_authors": [
+        "Corinne D. Scown"
+      ]
+    },
+    {
+      "ts": "1797338445.325979",
+      "doi": "10.1021/acs.est.6c10316",
+      "title": "Prioritizing Early Opportunities to Enhance Carbon Efficiency at Biorefineries",
+      "journal": "Environmental Science & Technology",
+      "topics": [
+        "Followed Authors"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_author",
+      "published": "2026-12-11",
+      "title_only": false,
+      "matched_authors": [
+        "Jeremy S. Guest"
+      ]
+    },
+    {
+      "ts": "1797338445.404309",
+      "doi": "10.21203/rs.3.rs-7785899/v1",
+      "title": "Knowledge-Infused Language Models for the Water and Sustainability Domain",
+      "journal": "Research Square",
+      "topics": [
+        "Followed Authors"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "openalex_author",
+      "published": "2026-12-08",
+      "title_only": false,
+      "matched_authors": [
+        "Jun\u2010Jie Zhu"
+      ]
+    },
+    {
+      "ts": "1797338445.540389",
+      "doi": null,
+      "title": "Why all of us should care about who leaves astronomy",
+      "journal": "Nature Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1797338445.609139",
+      "doi": null,
+      "title": "Beyond Marie Sk\u0142odowska-Curie: women in science need more than one role model",
+      "journal": "Nature Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1797338445.688309",
+      "doi": null,
+      "title": "How to spot a sham scientific society \u2014 and protect your reputation",
+      "journal": "Nature Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1797338445.760849",
+      "doi": null,
+      "title": "As an academic, I thought I needed permission to explore beyond my discipline",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1797338445.825149",
+      "doi": null,
+      "title": "\u2018Paralyzing\u2019: How Trump brought chaos and uncertainty to a top research school",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1797338445.902859",
+      "doi": null,
+      "title": "I fell off my horse and into a midcareer crisis",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-15",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
     }
   ],
   "runs": [
@@ -4944,6 +5347,31 @@
       "claude_input_tokens": 948066,
       "claude_output_tokens": 90504,
       "claude_cost_usd": 0.1401,
+      "empty_feeds": []
+    },
+    {
+      "date": "2026-12-15",
+      "collected": {
+        "rss": 76,
+        "openalex_journal": 454,
+        "openalex_keyword": 257,
+        "openalex_author": 4
+      },
+      "duplicates_removed": 157,
+      "already_posted_removed": 3,
+      "scored": 602,
+      "skipped_no_abstract": 23,
+      "relevant": 62,
+      "posted": 30,
+      "posted_by_lane": {
+        "rss": 17,
+        "openalex_journal": 3,
+        "openalex_keyword": 6,
+        "openalex_author": 4
+      },
+      "claude_input_tokens": 945806,
+      "claude_output_tokens": 97634,
+      "claude_cost_usd": 0.1434,
       "empty_feeds": []
     }
   ]
