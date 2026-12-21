@@ -4953,6 +4953,292 @@
       "source_lane": "rss",
       "published": "",
       "title_only": false
+    },
+    {
+      "ts": "1797894500.987109",
+      "doi": "10.1039/d6ee06487f",
+      "title": "Achieving month-scale cogeneration of freshwater and electricity from hypersaline brines through multiscale ionic regulation",
+      "journal": "Energy & Environmental Science",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "rss",
+      "published": "2026-12-16",
+      "title_only": false
+    },
+    {
+      "ts": "1797894501.064649",
+      "doi": "10.1038/s41560-026-02140-4",
+      "title": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite\u2013organic tandem modules",
+      "journal": "Nature Energy",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "rss",
+      "published": "2026-12-21",
+      "title_only": false
+    },
+    {
+      "ts": "1797894501.147379",
+      "doi": "10.1038/s41560-026-02176-6",
+      "title": "Resilience implications of consumer energy resources control",
+      "journal": "Nature Energy",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "rss",
+      "published": "2026-12-14",
+      "title_only": false
+    },
+    {
+      "ts": "1797894501.228739",
+      "doi": "10.1039/d6ee06493k",
+      "title": "Chemically modified hydrogels to improve geothermal reservoir performance by enabling flow control via size-shifting microspheres",
+      "journal": "Energy & Environmental Science",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "openalex_journal",
+      "published": "2027-01-01",
+      "title_only": false
+    },
+    {
+      "ts": "1797894501.311869",
+      "doi": "10.1021/acsestwater.6c01354",
+      "title": "Effect-Based Assessment of Bottom Sediment Toxicity along Rural\u2013Urban Stream Gradients",
+      "journal": "ACS ES&T Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "rss",
+      "published": "2026-12-17",
+      "title_only": false
+    },
+    {
+      "ts": "1797894501.384079",
+      "doi": "10.1021/acsestwater.6c00663",
+      "title": "Variable-Wavelength UV Light Inactivation of Enteric Viruses and Bacteriophage Surrogates for Direct Potable Reuse",
+      "journal": "ACS ES&T Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-16",
+      "title_only": false
+    },
+    {
+      "ts": "1797894501.468549",
+      "doi": "10.1021/acsestwater.6c00972",
+      "title": "Residual Disinfection Strategies for Controlling Nontuberculous Mycobacteria in Hospital Drinking Water Plumbing Systems",
+      "journal": "ACS ES&T Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-16",
+      "title_only": false
+    },
+    {
+      "ts": "1797894501.543299",
+      "doi": "10.1021/acsestwater.6c00864",
+      "title": "Local Hydrology, Watershed Size, and Storm Dynamics Influence the Spatiotemporal Occurrence and Distribution of 6PPD-quinone in the Chesapeake Bay Watershed",
+      "journal": "ACS ES&T Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-16",
+      "title_only": false
+    },
+    {
+      "ts": "1797894501.635229",
+      "doi": "10.1021/acssuschemeng.6c06939",
+      "title": "A Self-Activating Clinker-Free Binder from Sunflower Shell Ash, Fly Ash, and Quicklime: Hydration Mechanisms, Performance, and Environmental Assessment",
+      "journal": "ACS Sustainable Chemistry & Engineering",
+      "topics": [
+        "Cement/Concrete Recycling TEA/LCA"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "rss",
+      "published": "2026-12-18",
+      "title_only": false
+    },
+    {
+      "ts": "1797894501.714469",
+      "doi": "10.1016/j.conbuildmat.2026.149283",
+      "title": "Enhancing recycled aggregate concrete with waste glass powder: Mechanical performance, volumetric stability, and multiscale mechanisms",
+      "journal": "Construction and Building Materials",
+      "topics": [
+        "Cement/Concrete Recycling TEA/LCA"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-17",
+      "title_only": false
+    },
+    {
+      "ts": "1797894501.791919",
+      "doi": "10.3390/ma19245382",
+      "title": "Mine Tailings-Based Low-Carbon Cementitious Materials: Raw Material Characterization, Mechanical and Durability Performance, Reaction Mechanisms, and Carbon Footprint Analysis",
+      "journal": "Materials",
+      "topics": [
+        "Cement/Concrete Recycling TEA/LCA"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-16",
+      "title_only": false
+    },
+    {
+      "ts": "1797894501.866459",
+      "doi": "10.1021/acssuschemeng.6c09945",
+      "title": "Multisource Greenhouse-Gas Burden Propagation for Product-Level Carbon-Footprint Attribution in Biomass-Integrated Refineries",
+      "journal": "ACS Sustainable Chemistry & Engineering",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "rss",
+      "published": "2026-12-18",
+      "title_only": false
+    },
+    {
+      "ts": "1797894501.943759",
+      "doi": "10.1016/j.wasman.2026.116063",
+      "title": "The lifetime riddle in apparel Life Cycle Assessment (LCA): A comparative analysis of policy-driven LCA-based frameworks",
+      "journal": "Waste Management",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-18",
+      "title_only": false
+    },
+    {
+      "ts": "1797894502.023549",
+      "doi": "10.32604/ee.2026.082598",
+      "title": "Techno-Economic and Life Cycle Assessment for a Hydrogen Production System Using Renewable Energy",
+      "journal": "Energy Engineering",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "openalex_keyword",
+      "published": "2027-01-01",
+      "title_only": false
+    },
+    {
+      "ts": "1797894502.094799",
+      "doi": "10.17632/963jbj89dn",
+      "title": "Life cycle assessment of bio-binder application in road construction \u2013 case study of the Netherlands",
+      "journal": "Mendeley Data",
+      "topics": [
+        "Biobinder (TEA/LCA/supply chain)"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-15",
+      "title_only": false
+    },
+    {
+      "ts": "1797894502.165769",
+      "doi": "10.1016/j.cscm.2026.e06850",
+      "title": "Multi-scale evaluation of a bio-bitumen derived from cashew nut shell liquid and natural rock asphalt for sustainable asphalt mixtures",
+      "journal": "Case Studies in Construction Materials",
+      "topics": [
+        "Biobinder (TEA/LCA/supply chain)"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-14",
+      "title_only": false
+    },
+    {
+      "ts": "1797894502.326349",
+      "doi": null,
+      "title": "How to spot the career wins sitting in your inbox",
+      "journal": "Nature Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1797894502.397089",
+      "doi": null,
+      "title": "Microbe mug shots: what drawing cartoons taught me about communicating science",
+      "journal": "Nature Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1797894502.467429",
+      "doi": null,
+      "title": "The setbacks that catapulted these 14 scientists to career success",
+      "journal": "Nature Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1797894502.535889",
+      "doi": null,
+      "title": "My science fell down AI\u2019s slippery slope, but I\u2019m reclaiming my accountability",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1797894502.608119",
+      "doi": null,
+      "title": "As an academic, I thought I needed permission to explore beyond my discipline",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1797894502.687479",
+      "doi": null,
+      "title": "\u2018Paralyzing\u2019: How Trump brought chaos and uncertainty to a top research school",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-21",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
     }
   ],
   "runs": [
@@ -5372,6 +5658,30 @@
       "claude_input_tokens": 945806,
       "claude_output_tokens": 97634,
       "claude_cost_usd": 0.1434,
+      "empty_feeds": []
+    },
+    {
+      "date": "2026-12-21",
+      "collected": {
+        "rss": 53,
+        "openalex_journal": 435,
+        "openalex_keyword": 254,
+        "openalex_author": 1
+      },
+      "duplicates_removed": 121,
+      "already_posted_removed": 8,
+      "scored": 591,
+      "skipped_no_abstract": 22,
+      "relevant": 57,
+      "posted": 22,
+      "posted_by_lane": {
+        "rss": 12,
+        "openalex_journal": 6,
+        "openalex_keyword": 4
+      },
+      "claude_input_tokens": 925008,
+      "claude_output_tokens": 95512,
+      "claude_cost_usd": 0.1403,
       "empty_feeds": []
     }
   ]
