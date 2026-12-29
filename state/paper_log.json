@@ -5239,6 +5239,279 @@
       "source_lane": "rss",
       "published": "",
       "title_only": false
+    },
+    {
+      "ts": "1798505119.829489",
+      "doi": "10.1039/d6ee06047a",
+      "title": "Atmospheric CO 2 splitting using a visible light-driven Z-scheme photocatalyst in a gas-phase flow reactor",
+      "journal": "Energy & Environmental Science",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "rss",
+      "published": "2026-12-24",
+      "title_only": false
+    },
+    {
+      "ts": "1798505119.922049",
+      "doi": "10.1039/d5ee05815e",
+      "title": "Intelligent health management for maritime fuel cells: a roadmap integrating electrochemical impedance spectroscopy and machine learning",
+      "journal": "Energy & Environmental Science",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_journal",
+      "published": "2027-01-01",
+      "title_only": false
+    },
+    {
+      "ts": "1798505120.009569",
+      "doi": "10.1039/d6ee05523k",
+      "title": "Reaction-priority gating enables ionic-liquid electrolytes for 80 \u00b0C lithium metal batteries",
+      "journal": "Energy & Environmental Science",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_journal",
+      "published": "2027-01-01",
+      "title_only": false
+    },
+    {
+      "ts": "1798505120.092829",
+      "doi": "10.1039/d6ee03222b",
+      "title": "Unlocking the energy potential of lithium: from rechargeable batteries to future nuclear technologies",
+      "journal": "Energy & Environmental Science",
+      "topics": [
+        "Cross-Cutting / High-Impact"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_journal",
+      "published": "2027-01-01",
+      "title_only": false
+    },
+    {
+      "ts": "1798505120.183839",
+      "doi": "10.1021/acsestengg.6c00779",
+      "title": "The Cost of Clean: Toward Standardized Performance and Sustainability Metrics for PFAS Treatment",
+      "journal": "ACS ES&T Engineering",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "rss",
+      "published": "2026-12-26",
+      "title_only": false
+    },
+    {
+      "ts": "1798505120.263109",
+      "doi": "10.1021/acsestwater.6c01394",
+      "title": "Economic Feasibility of Water Purification Methods Focusing on Economic Indicators and Enhancement Strategies",
+      "journal": "ACS ES&T Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "rss",
+      "published": "2026-12-26",
+      "title_only": false
+    },
+    {
+      "ts": "1798505120.391309",
+      "doi": "10.1021/acsestwater.6c01377",
+      "title": "Utility-Specific Microdiversity of Legionella and Mycobacterium across Five U.S. Drinking Water Systems",
+      "journal": "ACS ES&T Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "rss",
+      "published": "2026-12-26",
+      "title_only": false
+    },
+    {
+      "ts": "1798505120.480679",
+      "doi": "10.1021/acsestwater.6c01421",
+      "title": "A Method for Tryptophan-like Fluorescence as an Alternative Fecal Indicator in Natural Waters",
+      "journal": "ACS ES&T Water",
+      "topics": [
+        "Water/Wastewater Treatment (teaching)"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "rss",
+      "published": "2026-12-23",
+      "title_only": false
+    },
+    {
+      "ts": "1798505120.562119",
+      "doi": "10.1016/j.conbuildmat.2026.149264",
+      "title": "Experimental performance and decarbonization potential of alternative cement systems with low Portland clinker content",
+      "journal": "Construction and Building Materials",
+      "topics": [
+        "Cement/Concrete Recycling TEA/LCA"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-22",
+      "title_only": false
+    },
+    {
+      "ts": "1798505120.640839",
+      "doi": "10.1016/j.jclepro.2026.150267",
+      "title": "Beyond recyclability: a global circularity index for three generations of concrete with 100% recycled aggregates",
+      "journal": "Journal of Cleaner Production",
+      "topics": [
+        "Cement/Concrete Recycling TEA/LCA"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-23",
+      "title_only": true
+    },
+    {
+      "ts": "1798505120.730629",
+      "doi": "10.1007/s43979-026-00192-9",
+      "title": "Global concrete waste recycling promotes white carbon cycle",
+      "journal": "Carbon Neutrality",
+      "topics": [
+        "Cement/Concrete Recycling TEA/LCA"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-21",
+      "title_only": false
+    },
+    {
+      "ts": "1798505120.809509",
+      "doi": "10.1016/j.jclepro.2026.150296",
+      "title": "Endogenizing service life in the life-cycle assessment of asphalt pavements: a performance-coupled analysis of maintenance-stage greenhouse-gas emissions",
+      "journal": "Journal of Cleaner Production",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-26",
+      "title_only": true
+    },
+    {
+      "ts": "1798505120.895479",
+      "doi": "10.1016/j.jclepro.2026.150248",
+      "title": "Advancing environmental assessment through knowledge-graph\u2013driven semantic search of life cycle inventory databases",
+      "journal": "Journal of Cleaner Production",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-24",
+      "title_only": false
+    },
+    {
+      "ts": "1798505120.976599",
+      "doi": "10.1016/j.psep.2026.110117",
+      "title": "A Planetary Boundaries-based decision framework for early-stage biorefinery design: Application to phenolic compounds recovery from agro-industrial residues",
+      "journal": "Process Safety and Environmental Protection",
+      "topics": [
+        "New TEA/LCA Methods"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-22",
+      "title_only": false
+    },
+    {
+      "ts": "1798505121.054969",
+      "doi": "10.1016/j.jclepro.2026.150085",
+      "title": "Methane production from sweet sorghum juice in UASB reactors in series: effects of organic loading rate and biochar on process stability and microbial dynamics",
+      "journal": "Journal of Cleaner Production",
+      "topics": [
+        "Sargassum/Seaweed (HTL, AD, arrested AD)"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_journal",
+      "published": "2026-12-21",
+      "title_only": false
+    },
+    {
+      "ts": "1798505121.133839",
+      "doi": null,
+      "title": "Microalgal biofuels for the civil aviation: assessing the technoeconomic limitations of its autotrophic production via hydrothermal liquefaction under Belgian conditions",
+      "journal": "ORBi (University of Li\u00e8ge)",
+      "topics": [
+        "Sargassum/Seaweed (HTL, AD, arrested AD)"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_keyword",
+      "published": "2027-01-11",
+      "title_only": false
+    },
+    {
+      "ts": "1798505121.206239",
+      "doi": "10.1021/acsomega.6c07901",
+      "title": "Aquatic Plant Biomass as an Underused Feedstock for Biorefinery: Resource Characteristics, Conversion Pathways, and Sustainability Trade-Offs",
+      "journal": "ACS Omega",
+      "topics": [
+        "Sargassum/Seaweed (HTL, AD, arrested AD)"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-22",
+      "title_only": false
+    },
+    {
+      "ts": "1798505121.280969",
+      "doi": "10.1016/j.fuproc.2026.108706",
+      "title": "Rheological hardening and chemical evolution of a pyrolysis-derived 100% bio-based binder during thermo-oxidative ageing",
+      "journal": "Fuel Processing Technology",
+      "topics": [
+        "Biobinder (TEA/LCA/supply chain)"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "openalex_keyword",
+      "published": "2026-12-22",
+      "title_only": false
+    },
+    {
+      "ts": "1798505121.449109",
+      "doi": null,
+      "title": "Teaching during grad school isn\u2019t easy, but it\u2019s worth it",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1798505121.532769",
+      "doi": null,
+      "title": "AI-polished emails, a classroom experiment:",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
+    },
+    {
+      "ts": "1798505121.627329",
+      "doi": null,
+      "title": "My science fell down AI\u2019s slippery slope, but I\u2019m reclaiming my accountability",
+      "journal": "Science Careers",
+      "topics": [
+        "Broader Reading"
+      ],
+      "posted_date": "2026-12-29",
+      "source_lane": "rss",
+      "published": "",
+      "title_only": false
     }
   ],
   "runs": [
@@ -5683,6 +5956,36 @@
       "claude_output_tokens": 95512,
       "claude_cost_usd": 0.1403,
       "empty_feeds": []
+    },
+    {
+      "date": "2026-12-29",
+      "collected": {
+        "rss": 37,
+        "openalex_journal": 360,
+        "openalex_keyword": 255,
+        "openalex_author": 1
+      },
+      "duplicates_removed": 109,
+      "already_posted_removed": 10,
+      "scored": 508,
+      "skipped_no_abstract": 25,
+      "relevant": 53,
+      "posted": 21,
+      "posted_by_lane": {
+        "rss": 8,
+        "openalex_journal": 8,
+        "openalex_keyword": 5
+      },
+      "claude_input_tokens": 791537,
+      "claude_output_tokens": 81587,
+      "claude_cost_usd": 0.1199,
+      "empty_feeds": [
+        "Nature Chemical Engineering",
+        "Nature Energy",
+        "Nature Sustainability",
+        "Nature Water",
+        "Journal of Industrial Ecology"
+      ]
     }
   ]
 }
